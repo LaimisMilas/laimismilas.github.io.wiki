@@ -1,0 +1,2 @@
+Kada reikia administruoti svetainę, būtų patogiau kai navigacijos TAB'us butu galima keisti vienoke vietoje o prisitaikyti visur kur naudojamas.
+Sprendiną reikia rašyti su JavaScriptu, kitaip kolkas nesigaus nes Git-Hub leidzia hostinti tik HTML ir JS, CSS.
